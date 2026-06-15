@@ -1,0 +1,156 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: Segoe UI, sans-serif;
+ }
+ 
+ body {
+     min-height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background: linear-gradient( 135deg, #0f0f0f, #2b2b2b, #595959);
+ }
+ 
+ .container {
+     width: 420px;
+     padding: 25px;
+     border-radius: 25px;
+     background: rgba(255, 255, 255, 0.08);
+     backdrop-filter: blur(10px);
+     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+     text-align: center;
+ }
+ 
+ img {
+     width: 180px;
+     margin-bottom: 10px;
+ }
+ 
+ h1 {
+     color: white;
+     margin-bottom: 20px;
+ }
+ 
+ .input-section {
+     display: flex;
+     gap: 10px;
+ }
+ 
+ #taskInput {
+     flex: 1;
+     padding: 12px;
+     border: none;
+     border-radius: 12px;
+     outline: none;
+ }
+ 
+ .input-section button {
+     width: 50px;
+     border: none;
+     border-radius: 12px;
+     cursor: pointer;
+     background: #00c896;
+     color: white;
+     font-size: 22px;
+ }
+ 
+ .input-section button:hover {
+     transform: scale(1.05);
+ }
+ 
+ .stats {
+     display: flex;
+     gap: 15px;
+     margin: 20px 0;
+ }
+ 
+ .card {
+     flex: 1;
+     background: #1f1f1f;
+     padding: 12px;
+     border-radius: 15px;
+     color: white;
+ }
+ 
+ .progress-bar {
+     height: 12px;
+     background: #444;
+     border-radius: 10px;
+     overflow: hidden;
+     margin-bottom: 20px;
+ }
+ 
+ #progressFill {
+     width: 0%;
+     height: 100%;
+     background: #00c896;
+     transition: 0.4s;
+ }
+ 
+ #taskList {
+     margin-top: 10px;
+ }
+ 
+ #taskList li {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 12px;
+     margin: 10px 0;
+     background: #ffffff;
+     border-radius: 12px;
+     animation: slideIn .3s ease;
+ }
+ 
+ .task-section {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+     cursor: pointer;
+ }
+ 
+ .tick {
+     font-size: 20px;
+ }
+ 
+ .completed .task-text {
+     text-decoration: line-through;
+     color: gray;
+ }
+ 
+ .delete-btn {
+     background: red;
+     color: white;
+     border: none;
+     padding: 8px 12px;
+     border-radius: 8px;
+     cursor: pointer;
+ }
+ 
+ .delete-btn:hover {
+     opacity: 0.8;
+ }
+ 
+ #progress {
+     color: white;
+     margin-top: 15px;
+ }
+ 
+ #quotes {
+     color: #d4d4d4;
+     margin-top: 10px;
+     font-style: italic;
+ }
+ 
+ @keyframes slideIn {
+     from {
+         opacity: 0;
+         transform: translateY(-10px);
+     }
+     to {
+         opacity: 1;
+         transform: translateY(0);
+     }
+ }

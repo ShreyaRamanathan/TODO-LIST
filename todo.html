@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO LIST</title>
+    <link rel="stylesheet" href="todo.css">
+    <link rel="icon" type="image/png" href="favicon.jpg">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <img src="todo.jpg" alt="todo">
+
+        <h1>WHAT'S PENDING?</h1>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Add a new task...">
+            <button onclick="addTask()">+</button>
+        </div>
+
+        <div class="stats">
+            <div class="card">
+                <h3 id="totalTasks">0</h3>
+                <p>Total</p>
+            </div>
+
+            <div class="card">
+                <h3 id="doneTasks">0</h3>
+                <p>Done</p>
+            </div>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+
+        <ol id="taskList"></ol>
+
+        <p id="progress">Completed: 0/0</p>
+
+        <p id="quotes">"Small steps every day."</p>
+
+    </div>
+
+    <script src="todo.js"></script>
+
+</body>
+<script src="todo.js"></script>
+
+</html>
